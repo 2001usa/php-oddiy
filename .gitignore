@@ -1,0 +1,9 @@
+.env
+vendor/
+logs/
+cloudflared.exe
+ngrok.exe
+composer.phar
+composer.lock
+.cloudflared/
+*.log
